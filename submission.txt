@@ -1,0 +1,3 @@
+Paper title: Topological descriptors for learning-based, rotation-invariant protein surface classification
+Authors: Marco Guerra, Ulderico Fugacci, Silvia Biasotti
+OS: Ubuntu Linux 22.04
