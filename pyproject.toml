@@ -1,0 +1,23 @@
+[project]
+name = "ProteinClassificationRelease"
+version = "0.1.0"
+description = "Replicability test repository for the paper Topological descriptors for learning-based, rotation-invariant protein surface classification"
+readme = "README.md"
+authors = [
+    { name = "Marco Guerra", email = "marco.guerra192@gmail.com" }
+]
+requires-python = ">=3.10"
+dependencies = [
+    "gudhi==3.12.0",
+    "joblib==1.5.3",
+    "matplotlib==3.10.8",
+    "numpy==2.2.6",
+    "pandas==2.3.3",
+    "scikit-learn==1.7.2",
+    "scipy==1.15.3",
+    "seaborn==0.13.2",
+    "torch>=2.13.0",
+]
+
+[tool.uv]
+package = false

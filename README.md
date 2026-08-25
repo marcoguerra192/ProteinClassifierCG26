@@ -18,6 +18,9 @@ The script automatically checks whether GPU-torch is available and uses it if po
 - At least 2 GB disk, no GPU required but can be used if a GPU-built torch is available
 
 ## Installation
+There are two ways to set up the environment. Both produce the same result; the first needs only Python, the second needs [uv](https://docs.astral.sh/uv/).
+
+#### Bash
 
 CPU installation, hardware independent (slower):
 
@@ -31,6 +34,13 @@ GPU installation, CUDA 12.1 build (faster):
 
     source venv/bin/activate
 
+#### uv
+`uv sync` reads `pyproject.toml` and the committed `uv.lock`:
+
+    uv sync
+
+This installs the CPU build of PyTorch.
+
 ## Reproducing the main result
 
     python reproduce_table1.py
@@ -43,6 +53,10 @@ If you need to speed up computations, you can change the number of seeds. This w
 
 Anyways, you cannot use fewer than 3 seeds. 
 Outputs are written to `results/`.
+
+With uv you can skip activation and run directly:
+
+    uv run python reproduce_table1.py
 
 ## Data
 
@@ -60,4 +74,4 @@ The software is licensed under GPL-3. That is because it relies on gudhi package
 
 ## Citation
 
-TBA
+10.1016/j.cag.2026.104688
